@@ -624,6 +624,78 @@ defineProps<{ variant: ProjectCoverVariant }>()
       >.json</text>
     </g>
 
+    <!-- sail: FirstShip V4.2 Quarter Sail brand badge -->
+    <g v-else-if="variant === 'sail'">
+      <g class="cover__g">
+        <line
+          x1="16"
+          y1="44"
+          x2="184"
+          y2="44"
+          class="cover__hairline"
+        />
+        <line
+          x1="28"
+          y1="60"
+          x2="172"
+          y2="60"
+          class="cover__hairline"
+        />
+        <line
+          x1="16"
+          y1="76"
+          x2="184"
+          y2="76"
+          class="cover__hairline"
+        />
+      </g>
+      <g
+        class="cover__brand"
+        transform="translate(68 28)"
+      >
+        <defs>
+          <linearGradient
+            id="firstship-sail-bg"
+            x1="12"
+            y1="0"
+            x2="52"
+            y2="64"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop
+              offset="0%"
+              stop-color="#D93D1C"
+            />
+            <stop
+              offset="50%"
+              stop-color="#D63B1B"
+            />
+            <stop
+              offset="100%"
+              stop-color="#D23719"
+            />
+          </linearGradient>
+        </defs>
+        <rect
+          width="64"
+          height="64"
+          rx="14"
+          fill="url(#firstship-sail-bg)"
+          stroke="none"
+        />
+        <path
+          d="M12.93 33.02 L15.18 13.23 C15.37 11.57 16.94 10.42 18.58 10.74 C32.02 13.34 46.38 20.15 52.02 32.27 C52.81 33.97 51.57 35.91 49.70 35.91 L15.51 35.91 C13.96 35.91 12.75 34.56 12.93 33.02 Z"
+          fill="#FFFFFF"
+          stroke="none"
+        />
+        <path
+          d="M13.08 46.60 C12.59 44.96 13.82 43.31 15.53 43.31 L49.91 43.31 C52 43.31 53.05 45.85 51.57 47.33 L46.35 52.55 C45.86 53.04 45.20 53.31 44.51 53.31 L17.03 53.31 C15.89 53.31 14.87 52.56 14.54 51.46 Z"
+          fill="#FFFFFF"
+          stroke="none"
+        />
+      </g>
+    </g>
+
     <!-- bus: event lines for react-native-bus -->
     <g
       v-else-if="variant === 'bus'"

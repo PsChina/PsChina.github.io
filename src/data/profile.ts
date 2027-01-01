@@ -10,10 +10,11 @@ export const profile: Profile = {
     en: 'Shenzhen',
   },
   summary: {
-    zh: '11 年前端工程师。把想法做成稳定、好用的 Web 产品 —— 官网、管理后台、数据看板与轻量 SaaS MVP。',
-    en: 'Frontend engineer with 11 years of experience turning ideas into polished web products — websites, dashboards and lightweight SaaS MVPs.',
+    zh: '11 年前端工程师与独立产品构建者。把想法做成稳定、好用的 Web / 移动端产品与 AI 开发者工具 —— 正在 LeituLab 打造 FirstShip · 初造。',
+    en: 'Frontend engineer and indie builder with 11 years of experience turning ideas into polished web, mobile, and AI developer products — currently building FirstShip at LeituLab.',
   },
   taglineRoles: [
+    { zh: '独立产品 · FirstShip 初造', en: 'Indie Product · FirstShip' },
     { zh: '前端工程师', en: 'Frontend Engineer' },
     { zh: '产品型 Web 开发', en: 'Product-minded Web Development' },
     { zh: '官网与落地页', en: 'Websites & Landing Pages' },

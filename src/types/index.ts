@@ -51,6 +51,7 @@ export interface Project {
 }
 
 export type ProjectCoverVariant =
+  | 'sail'
   | 'rings'
   | 'grid'
   | 'wave'

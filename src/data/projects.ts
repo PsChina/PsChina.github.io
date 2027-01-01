@@ -2,6 +2,44 @@ import type { Project } from '@/types'
 
 export const projects: Project[] = [
   {
+    id: 'firstship',
+    title: { zh: 'FirstShip · 初造', en: 'FirstShip (初造)' },
+    role: { zh: '创始人 · 独立开发', en: 'Founder & Builder' },
+    period: '2026 — Present',
+    desc: {
+      zh: '用 AI 亲手构建、拆解并上线你的第一个真实应用，在实践中学会软件工程。覆盖 iPhone 与 Web 工作台，即将正式上线。',
+      en: 'Learn software engineering by building, inspecting, and shipping your first real app with AI. Across iPhone and the web workbench — launching soon.',
+    },
+    highlights: [
+      { zh: '结构化动手课程，贯通 iPhone 与 Web 工作台', en: 'Guided studio path across iPhone and web workbench' },
+      { zh: '2D / 3D UI 结构透视器，逐层拆解真实界面与布局', en: '2D / 3D UI Structure Inspector for live layouts and layers' },
+      { zh: '本地优先事务存储，支持 BYOK 与经授权托管 AI，随时导出', en: 'Local-first storage with BYOK or consented hosted AI, export anytime' },
+    ],
+    tags: ['react-native', 'expo', 'typescript', 'swift', 'ai-agent'],
+    featured: true,
+    cover: 'sail',
+    url: 'https://leitulab.com',
+  },
+  {
+    id: 'deepseek-as-subagent',
+    title: { zh: 'DeepSeek as Sub-Agent (MCP)', en: 'DeepSeek as Sub-Agent (MCP)' },
+    role: { zh: '独立开发', en: 'Solo build' },
+    period: '2026.01 — Present',
+    desc: {
+      zh: '将 DeepSeek 或 OpenAI 兼容本地模型封装为真正的 MCP sub-agent，运行独立 7 工具编码循环，可接入 Claude Code、Codex CLI 与 Antigravity。GitHub ⭐70 · Awesome MCP Servers 收录。',
+      en: 'Wraps DeepSeek or OpenAI-compatible local models as a real MCP sub-agent with an autonomous 7-tool coding loop inside Claude Code, Codex CLI, and Antigravity. GitHub ⭐70 · Awesome MCP Servers.',
+    },
+    highlights: [
+      { zh: '7 工具自主编码循环（Read / Write / Edit / Bash / Glob / Grep / NotebookEdit）', en: 'Autonomous 7-tool loop (Read / Write / Edit / Bash / Glob / Grep / NotebookEdit)' },
+      { zh: '工作区范围写入、沙箱化 Bash 与独立只读分析 API', en: 'Workspace-scoped writes, bounded/sandboxed Bash, and separate read-only APIs' },
+      { zh: '支持异步 job 会话，中途可发消息、查状态或取消', en: 'Async job-based sessions you can message, inspect, and cancel mid-flight' },
+    ],
+    tags: ['python', 'mcp', 'ai-agent', 'llm'],
+    featured: true,
+    cover: 'hex',
+    url: 'https://github.com/PsChina/deepseek-as-subagent',
+  },
+  {
     id: 'icc',
     title: { zh: 'ICC 智慧接处警 + 音视频插件', en: 'ICC Dispatch + RTC Plugin' },
     role: { zh: '独立负责', en: 'Tech lead' },
@@ -16,7 +54,6 @@ export const projects: Project[] = [
       { zh: 'WebSocket / WebWorker / Pinia 实战', en: 'WebSocket / WebWorker / Pinia in production' },
     ],
     tags: ['vue3', 'vue2', 'vue-demi', 'typescript', 'webrtc', 'websocket', 'pinia'],
-    featured: true,
     cover: 'rings',
   },
   {
@@ -119,24 +156,6 @@ export const projects: Project[] = [
     },
     tags: ['ios', 'objective-c', 'vue2'],
     cover: 'prism',
-  },
-  {
-    id: 'deepseek-as-subagent',
-    title: { zh: 'DeepSeek as Sub-Agent (MCP)', en: 'DeepSeek as Sub-Agent (MCP)' },
-    role: { zh: '独立开发', en: 'Solo build' },
-    period: '2026.01 — Present',
-    desc: {
-      zh: '将 DeepSeek 封装为真正的 MCP sub-agent（非 Q&A 端点），运行独立沙盒 Read/Edit/Bash 循环，可接入 Claude Code、Codex、Cursor、Cline 等任意 MCP 兼容编码 agent，端到端 token 节省。',
-      en: 'Wraps DeepSeek as a real MCP sub-agent (not a Q&A endpoint) with sandboxed Read/Edit/Bash loop. Plugs into any MCP-compatible coding agent — Claude Code, Codex, Cursor, Cline — for end-to-end token savings.',
-    },
-    highlights: [
-      { zh: 'MCP 协议实现，支持工具代理与流式响应', en: 'MCP protocol implementation with tool proxy & streaming' },
-      { zh: '独立沙盒读写循环，隔离主 agent 上下文', en: 'Sandboxed read/write loop, isolated from main agent context' },
-      { zh: '兼容多个主流 AI 编码客户端', en: 'Compatible with major AI coding clients' },
-    ],
-    tags: ['python', 'mcp', 'ai-agent', 'llm'],
-    cover: 'hex',
-    url: 'https://github.com/PsChina/deepseek-as-subagent',
   },
   {
     id: 'easy-filter',
